@@ -1,5 +1,5 @@
 <!--ARCADELAB
-title: Пинг-понг МЕГА v9
+title: Пинг-понг
 description: Пинг-понг со свободным режимом и исправленными бонусами
 emoji: 🏓
 color: green
